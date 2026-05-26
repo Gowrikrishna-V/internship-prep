@@ -7,3 +7,8 @@ This repository contains preparation material for internships.
 - DSA
 - Projects
 - Resume preparation
+
+## Resources
+- LeetCode
+- GitHub
+- Open source projects
