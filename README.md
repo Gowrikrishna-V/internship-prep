@@ -12,3 +12,7 @@ This repository contains preparation material for internships.
 - LeetCode
 - GitHub
 - Open source projects
+
+## Goals
+- Learn Git
+- Practice coding
